@@ -10,6 +10,7 @@ title: 程式設計與實習（一）：期末專案　教育電玩　作業筆�
 🌐 **作品網站（可直接執行）**：https://giyuunagi-cell.github.io/20261220/
 📦 **程式碼壓縮檔下載**：https://giyuunagi-cell.github.io/20261220/%E7%B9%B3%E4%BA%A4/%E6%95%99%E8%82%B2%E9%9B%BB%E7%8E%A9_20261220/%E6%95%99%E8%82%B2%E9%9B%BB%E7%8E%A9_20261220_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
 💻 **GitHub 原始碼**：https://github.com/giyuunagi-cell/20261220
+📝 **HackMD 筆記**：https://hackmd.io/@chenhongyi/rytMzXSWmg
 :::
 
 ## 詢問AI_1
@@ -1087,7 +1088,7 @@ title: 程式設計與實習（一）：期末專案　教育電玩　作業筆�
 
 ## 作業檢核清單
 
-> 完成 2 / 15 項（打包時間：2026/12/20 17:36:57）
+> 完成 2 / 15 項（打包時間：2026/12/20 17:38:25）
 
 - [x] 有詢問 AI 的筆記紀錄（1 段）
 - [ ] 驗收條件全部通過（0 / 0）
